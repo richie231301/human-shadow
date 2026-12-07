@@ -11,6 +11,7 @@ YouTube channel on psychology: human behavior, manipulation, relationships, powe
 - `src/Episode.tsx`: renders any episode JSON, one scene after another.
 - `src/components/`: reusable scene components, registered by name in `src/components/index.ts`.
 - `src/types/episode.ts`: episode JSON types.
+- `src/theme.ts`: channel style (colors, fonts, effects, motion). All visuals use it; don't hardcode colors.
 - `episodes/<slug>/episode.json`: one folder per episode. Copy `episodes/_template/`.
 - `public/assets/`: images, audio (music/sfx/voiceover), fonts, video. **`public/assets/index.json` is the asset index.**
 - `out/`: renders (generated; never read).

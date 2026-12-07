@@ -1,4 +1,18 @@
 {
   "updated": "2026-12-07",
-  "assets": []
+  "assets": [
+    {
+      "id": "style-reference",
+      "path": "assets/images/style-reference.png",
+      "category": "images",
+      "description": "Channel style guide: flat vintage-poster illustrations, dark brown/burnt orange/cream palette, condensed bold uppercase titles. Encoded in src/theme.ts. Reference only, not for use in videos.",
+      "tags": [
+        "style",
+        "reference",
+        "palette",
+        "typography"
+      ],
+      "usedIn": []
+    }
+  ]
 }
