@@ -1,0 +1,24 @@
+{
+  "name": "human-shadow",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Automated video production system for The Human Shadow YouTube channel",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "preview": "remotion render Episode out/preview.mp4 --frames=0-299",
+    "render": "remotion render Episode",
+    "typecheck": "tsc --noEmit",
+    "assets:index": "node scripts/index-assets.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "5.9.3"
+  }
+}
