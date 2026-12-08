@@ -2,7 +2,7 @@
 // Flat vintage-poster illustration: dark brown/black, burnt orange, cream text,
 // silhouettes, warm rim light, film grain, heavy vignette. All components use these tokens.
 import { loadFont as loadBarlow } from "@remotion/google-fonts/Barlow";
-import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
+import { loadFont as loadSpecialElite } from "@remotion/google-fonts/SpecialElite";
 
 export const colors = {
   black: "#120A07", // deepest shadows, silhouettes
@@ -16,18 +16,19 @@ export const colors = {
 } as const;
 
 // Only the weights we use are loaded, to keep renders fast.
-const oswald = loadOswald("normal", { weights: ["700"], subsets: ["latin"] });
+// Title font chosen by the channel owner: Special Elite (typewriter, "case file" feel). One weight only.
+const specialElite = loadSpecialElite("normal", { weights: ["400"], subsets: ["latin"] });
 const barlow = loadBarlow("normal", { weights: ["500"], subsets: ["latin"] });
 
 export const fonts = {
-  title: `${oswald.fontFamily}, 'Arial Narrow', sans-serif`, // bold condensed uppercase titles
+  title: `${specialElite.fontFamily}, 'Courier New', monospace`, // uppercase typewriter titles
   body: `${barlow.fontFamily}, 'Helvetica Neue', Arial, sans-serif`, // subtitles, captions
 } as const;
 
 export const type = {
-  titleSize: 120,
-  titleWeight: 700,
-  titleTracking: "0.01em",
+  titleSize: 104,
+  titleWeight: 400,
+  titleTracking: "0.02em",
   subtitleSize: 44,
   subtitleWeight: 500,
   lineHeight: 1.1,

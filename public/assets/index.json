@@ -1,6 +1,1261 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "assets": [
+    {
+      "id": "dark-underscore-01",
+      "path": "assets/audio/music/dark-underscore-01.mp3",
+      "category": "audio",
+      "description": "Dark, slow, ominous cinematic underscore, cello drones and sparse piano, 80 s. Reusable music bed (ElevenLabs music).",
+      "tags": [
+        "music",
+        "dark",
+        "underscore"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "dark-underscore-02",
+      "path": "assets/audio/music/dark-underscore-02.mp3",
+      "category": "audio",
+      "description": "Dark low-key documentary underscore, 3:00: pulsing low synth bass, muted piano, ticking texture. Logged as Instrumental Off by ElevenLabs: listen for vocals.",
+      "tags": [
+        "music",
+        "dark",
+        "tense",
+        "underscore",
+        "long"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "warm-resolve-01",
+      "path": "assets/audio/music/warm-resolve-01.mp3",
+      "category": "audio",
+      "description": "Warm hopeful underscore, 2:00: felt piano, soft strings, brightening. For solutions/closing sections. Logged as Instrumental Off: listen for vocals.",
+      "tags": [
+        "music",
+        "warm",
+        "hopeful",
+        "closing"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "boom-low",
+      "path": "assets/audio/sfx/boom-low.mp3",
+      "category": "audio",
+      "description": "Deep cinematic low boom with long reverb tail, 6 s. For reveals and key numbers.",
+      "tags": [
+        "sfx",
+        "impact"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "door-knock",
+      "path": "assets/audio/sfx/door-knock.mp3",
+      "category": "audio",
+      "description": "Three slow knocks on a wooden door with night ambience, 12 s (knocks in the first 3 s).",
+      "tags": [
+        "sfx",
+        "door"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "pen-signature",
+      "path": "assets/audio/sfx/pen-signature.mp3",
+      "category": "audio",
+      "description": "Pen signing on paper, 3 s.",
+      "tags": [
+        "sfx",
+        "paper"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "switch-click-hum",
+      "path": "assets/audio/sfx/switch-click-hum.mp3",
+      "category": "audio",
+      "description": "Heavy toggle switch click with electrical hum, 3 s.",
+      "tags": [
+        "sfx",
+        "switch",
+        "electric"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "whoosh-dark",
+      "path": "assets/audio/sfx/whoosh-dark.mp3",
+      "category": "audio",
+      "description": "Soft dark whoosh, 1 s. Transitions into title cards.",
+      "tags": [
+        "sfx",
+        "transition"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-00-cold-open",
+      "path": "assets/audio/voiceover/ep001-00-cold-open.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 00-cold-open",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-01-cover-me",
+      "path": "assets/audio/voiceover/ep001-01-cover-me.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 01-cover-me",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-01b-cta-comment",
+      "path": "assets/audio/voiceover/ep001-01b-cta-comment.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 call to action 1: comment question after chapter 1",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001",
+        "cta"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-02-why-it-works",
+      "path": "assets/audio/voiceover/ep001-02-why-it-works.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 02-why-it-works",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-03-twenty-dollars",
+      "path": "assets/audio/voiceover/ep001-03-twenty-dollars.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 03-twenty-dollars",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-04-love",
+      "path": "assets/audio/voiceover/ep001-04-love.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 04-love",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-05-price-changes",
+      "path": "assets/audio/voiceover/ep001-05-price-changes.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 05-price-changes",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-06-giant-ask",
+      "path": "assets/audio/voiceover/ep001-06-giant-ask.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 06-giant-ask",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-07-how-far",
+      "path": "assets/audio/voiceover/ep001-07-how-far.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 07-how-far",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-08-take-it-back",
+      "path": "assets/audio/voiceover/ep001-08-take-it-back.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 08-take-it-back",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-09-close",
+      "path": "assets/audio/voiceover/ep001-09-close.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 section 09-close",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-10-outro-cta",
+      "path": "assets/audio/voiceover/ep001-10-outro-cta.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, ep001 call to action 2: like, share, subscribe outro",
+      "tags": [
+        "voiceover",
+        "victor",
+        "ep001",
+        "cta"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-full-take",
+      "path": "assets/audio/voiceover/fitd-full-take.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, foot-in-the-door sample: full take with the OLD opening. 73.1 s. Use from ~12.6 s (\"In 1966...\") onward, after fitd-hook; cut point estimated from pauses, confirm by ear.",
+      "tags": [
+        "voiceover",
+        "victor",
+        "manipulation"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door"
+      ]
+    },
+    {
+      "id": "fitd-hook",
+      "path": "assets/audio/voiceover/fitd-hook.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, foot-in-the-door sample: new opening (\"If someone wants something big from you...\" to \"...better than you would think\"). 14.5 s. Play first.",
+      "tags": [
+        "voiceover",
+        "victor",
+        "manipulation",
+        "hook"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door"
+      ]
+    },
+    {
+      "id": "fitd-milgram",
+      "path": "assets/audio/voiceover/fitd-milgram.mp3",
+      "category": "audio",
+      "description": "Victor voiceover, Milgram segment of the foot-in-the-door sample, 42.7 s.",
+      "tags": [
+        "voiceover",
+        "victor",
+        "milgram"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door"
+      ]
+    },
+    {
+      "id": "ep001-c1-01-coworker-leans",
+      "path": "assets/images/ep001-c1-01-coworker-leans.png",
+      "category": "images",
+      "description": "Open-plan office, a coworker leaning over the partition of a desk with a friendly smile, asking a favor of a young adult in a burnt-orange shirt seated at a computer, warm desk lamp",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "coworker",
+        "leans"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c1-03-report-stack",
+      "path": "assets/images/ep001-c1-03-report-stack.png",
+      "category": "images",
+      "description": "A tall stack of paper reports and folders being dropped onto an already crowded office desk next to a coffee mug, a pair of hands letting go of the stack",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "report",
+        "stack"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c1-04-meeting",
+      "path": "assets/images/ep001-c1-04-meeting.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt standing nervously at the head of a long conference table, a row of silhouetted colleagues seated watching, projector glow",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "meeting"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c1-05-late-office",
+      "path": "assets/images/ep001-c1-05-late-office.png",
+      "category": "images",
+      "description": "Empty office at night, rows of dark desks and empty chairs, a single desk lamp lighting a young adult in a burnt-orange shirt still working alone, city lights through the window",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "late",
+        "office"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c1-06-reflection-window",
+      "path": "assets/images/ep001-c1-06-reflection-window.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt looking at their own faint reflection in a dark office window at night, the reflection looks back thoughtfully",
+      "tags": [
+        "illustration",
+        "ep001",
+        "06",
+        "reflection",
+        "window"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c1-07-many-hands",
+      "path": "assets/images/ep001-c1-07-many-hands.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt standing in the center, smiling, as many silhouetted hands reach in toward them from all sides holding papers, mugs and phones",
+      "tags": [
+        "illustration",
+        "ep001",
+        "07",
+        "many",
+        "hands"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c2-05-self-portrait",
+      "path": "assets/images/ep001-c2-05-self-portrait.png",
+      "category": "images",
+      "description": "A person in a burnt-orange shirt painting a portrait of themselves on an easel, the painted self looks noble and helpful, studio lamp",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "self",
+        "portrait"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c2-06-handshake",
+      "path": "assets/images/ep001-c2-06-handshake.png",
+      "category": "images",
+      "description": "Two people shaking hands warmly in a doorway, a sense of steadiness and trust, warm light between them, side view",
+      "tags": [
+        "illustration",
+        "ep001",
+        "06",
+        "handshake"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c3-01-twenty-bill",
+      "path": "assets/images/ep001-c3-01-twenty-bill.png",
+      "category": "images",
+      "description": "Two friends at a small cafe table, one sliding a folded banknote across the table to the other, coffee cups, warm window light",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "twenty",
+        "bill"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c3-02-phone-glow",
+      "path": "assets/images/ep001-c3-02-phone-glow.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt sitting on a couch in a dim apartment at night, face lit by a glowing phone screen, reading a message, uneasy expression",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "phone",
+        "glow"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c3-03-wallet-open",
+      "path": "assets/images/ep001-c3-03-wallet-open.png",
+      "category": "images",
+      "description": "Close-up of two hands opening a worn leather wallet that is nearly empty, a single coin falling out, dark table",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "wallet",
+        "open"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c3-04-bills-pile",
+      "path": "assets/images/ep001-c3-04-bills-pile.png",
+      "category": "images",
+      "description": "A kitchen table under a hanging lamp covered in a growing pile of envelopes and bills, a car key and a house key lying on top of the pile",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "bills",
+        "pile"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c3-05-digging",
+      "path": "assets/images/ep001-c3-05-digging.png",
+      "category": "images",
+      "description": "A person in a burnt-orange shirt standing in a deep pit still digging with a shovel, a ladder lying on the ground above, out of reach, dramatic light from above",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "digging"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-01-couple-sofa",
+      "path": "assets/images/ep001-c4-01-couple-sofa.png",
+      "category": "images",
+      "description": "A couple sitting close together on a sofa in a cozy living room, one with an arm around the other, warm lamp light, affectionate",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "couple",
+        "sofa"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-02-two-phones",
+      "path": "assets/images/ep001-c4-02-two-phones.png",
+      "category": "images",
+      "description": "Two hands holding smartphones toward each other, a glowing map location pin symbol floating between the screens, dark background",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "two",
+        "phones"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-03-leaving-door",
+      "path": "assets/images/ep001-c4-03-leaving-door.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt at the front door about to leave, coat on, while their partner watches from the couch with a frown, hallway light",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "leaving",
+        "door"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-04-window-alone",
+      "path": "assets/images/ep001-c4-04-window-alone.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt alone at an apartment window at dusk, looking down at a group of friends laughing together on the street below",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "window",
+        "alone"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-05-gentle-chain",
+      "path": "assets/images/ep001-c4-05-gentle-chain.png",
+      "category": "images",
+      "description": "Close-up of two hands holding each other tenderly, a thin delicate chain loosely wrapped around both wrists, warm rim light",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "gentle",
+        "chain"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c4-07-permission",
+      "path": "assets/images/ep001-c4-07-permission.png",
+      "category": "images",
+      "description": "A small figure in a burnt-orange shirt standing in a large empty room, raising a hand as if asking permission, in front of the huge looming silhouette of their partner",
+      "tags": [
+        "illustration",
+        "ep001",
+        "07",
+        "permission"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c5-01-concert-phone",
+      "path": "assets/images/ep001-c5-01-concert-phone.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt on a couch excitedly choosing concert seats on a phone, a glowing dreamlike image of a concert stage with lights rising from the screen",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "concert",
+        "phone"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c5-02-card-shock",
+      "path": "assets/images/ep001-c5-02-card-shock.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt at a laptop holding a credit card, face suddenly shocked and frowning at the screen glow, dark room",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "card",
+        "shock"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c5-03-small-print",
+      "path": "assets/images/ep001-c5-03-small-print.png",
+      "category": "images",
+      "description": "A large magnifying glass hovering over a long unrolled contract covered in tiny illegible lines, a pen lying beside it, desk lamp",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "small",
+        "print"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c5-04-dealership",
+      "path": "assets/images/ep001-c5-04-dealership.png",
+      "category": "images",
+      "description": "Car dealership showroom at night, a shiny car in the center, a salesman in a suit walking away toward a glass office in the back, a customer in a burnt-orange shirt left waiting at a desk",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "dealership"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c5-05-daydream-driveway",
+      "path": "assets/images/ep001-c5-05-daydream-driveway.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt standing in a suburban driveway at dusk, gazing at a glowing ghostly outline of a car that is not really there",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "daydream",
+        "driveway"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c6-01-moving-ask",
+      "path": "assets/images/ep001-c6-01-moving-ask.png",
+      "category": "images",
+      "description": "A friend standing at an apartment doorway holding a stack of moving boxes with a pleading smile, a young adult in a burnt-orange shirt in the doorway looking hesitant",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "moving",
+        "ask"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c6-02-stairs",
+      "path": "assets/images/ep001-c6-02-stairs.png",
+      "category": "images",
+      "description": "Looking up a steep, narrow apartment stairwell climbing three floors, moving boxes stacked on the landings, dramatic perspective",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "stairs"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c6-03-couch",
+      "path": "assets/images/ep001-c6-03-couch.png",
+      "category": "images",
+      "description": "Two friends carrying a sofa together down a sidewalk on a sunny morning, both smiling, a moving truck behind them",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "couch"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c6-04-kid-puppy",
+      "path": "assets/images/ep001-c6-04-kid-puppy.png",
+      "category": "images",
+      "description": "A small child tugging the sleeve of a parent in front of a pet shop window, a puppy in the window and a little hamster cage on a shelf",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "kid",
+        "puppy"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c7-02-scam-text",
+      "path": "assets/images/ep001-c7-02-scam-text.png",
+      "category": "images",
+      "description": "A person in a dark bedroom holding a glowing phone, a fishing line with a hook coming out of the phone screen toward them",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "scam",
+        "text"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c7-03-cult-dinner",
+      "path": "assets/images/ep001-c7-03-cult-dinner.png",
+      "category": "images",
+      "description": "A long candlelit dinner table with smiling silhouetted guests, a leader standing at the head of the table casting an enormous shadow over everyone on the wall",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "cult",
+        "dinner"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-01-dawn-window",
+      "path": "assets/images/ep001-c8-01-dawn-window.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt opening curtains to a bright golden dawn, light flooding into a dark room",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "dawn",
+        "window"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-02-blank-page",
+      "path": "assets/images/ep001-c8-02-blank-page.png",
+      "category": "images",
+      "description": "A clean desk in morning light with a single blank sheet of paper and a pen, a young adult in a burnt-orange shirt sitting down calmly to look at it",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "blank",
+        "page"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-03-stack-down",
+      "path": "assets/images/ep001-c8-03-stack-down.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt setting a heavy tower of cardboard boxes down on the floor and straightening up with relief",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "stack",
+        "down"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-04-breath",
+      "path": "assets/images/ep001-c8-04-breath.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt standing perfectly still with eyes closed taking a deep breath, while blurred silhouettes of people rush past on both sides",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "breath"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-05-scale",
+      "path": "assets/images/ep001-c8-05-scale.png",
+      "category": "images",
+      "description": "An old brass balance scale on a table, a large heavy weight being placed on one side, a young adult in a burnt-orange shirt studying it thoughtfully",
+      "tags": [
+        "illustration",
+        "ep001",
+        "05",
+        "scale"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-06-warm-no",
+      "path": "assets/images/ep001-c8-06-warm-no.png",
+      "category": "images",
+      "description": "Two friends facing each other, one gently declining with a hand on their heart and a kind smile, the other nodding understandingly, warm light",
+      "tags": [
+        "illustration",
+        "ep001",
+        "06",
+        "warm",
+        "no"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c8-07-path-fork",
+      "path": "assets/images/ep001-c8-07-path-fork.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt standing at a fork in a path at sunrise, turning to take the brighter path, long shadows",
+      "tags": [
+        "illustration",
+        "ep001",
+        "07",
+        "path",
+        "fork"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c9-01-kindness",
+      "path": "assets/images/ep001-c9-01-kindness.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt reaching down to help someone up from the ground, warm glowing light around their joined hands",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "kindness"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c9-02-lantern",
+      "path": "assets/images/ep001-c9-02-lantern.png",
+      "category": "images",
+      "description": "Two cupped hands protecting a small flame from the wind in the dark, the flame lighting the palms",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "lantern"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-c9-03-doorway",
+      "path": "assets/images/ep001-c9-03-doorway.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt pausing in a doorway with one hand on the frame, thinking before answering someone outside, warm light behind them, quiet moment",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "doorway"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-eo-01-yes-no-shadow",
+      "path": "assets/images/ep001-eo-01-yes-no-shadow.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt smiling and nodding to an unseen person off-frame, while their own long shadow on the wall behind them slumps with its head in its hands",
+      "tags": [
+        "illustration",
+        "ep001",
+        "01",
+        "yes",
+        "no",
+        "shadow"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-eo-02-arms-full",
+      "path": "assets/images/ep001-eo-02-arms-full.png",
+      "category": "images",
+      "description": "A young adult in a burnt-orange shirt walking while struggling to carry a teetering tower of cardboard boxes, a wallet and a phone balanced on top, tired posture",
+      "tags": [
+        "illustration",
+        "ep001",
+        "02",
+        "arms",
+        "full"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-eo-03-awake-bed",
+      "path": "assets/images/ep001-eo-03-awake-bed.png",
+      "category": "images",
+      "description": "Night bedroom seen from above, a young adult in a burnt-orange shirt lying awake in bed staring at the ceiling, thin moonlight through blinds",
+      "tags": [
+        "illustration",
+        "ep001",
+        "03",
+        "awake",
+        "bed"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "ep001-eo-04-tiny-steps",
+      "path": "assets/images/ep001-eo-04-tiny-steps.png",
+      "category": "images",
+      "description": "A long staircase of very small, shallow steps descending gently into deep darkness, a lone small figure in a burnt-orange shirt halfway down looking back up at the warm light at the top",
+      "tags": [
+        "illustration",
+        "ep001",
+        "04",
+        "tiny",
+        "steps"
+      ],
+      "usedIn": [
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-01-shadow-offer-figure",
+      "path": "assets/images/fitd-01-shadow-offer-figure.png",
+      "category": "images",
+      "description": "Cut-out of both figures from fitd-01-shadow-offer (transparent background).",
+      "tags": [
+        "figure-layer",
+        "manipulation"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-01-shadow-offer-plate",
+      "path": "assets/images/fitd-01-shadow-offer-plate.png",
+      "category": "images",
+      "description": "Clean plate: fitd-01-shadow-offer with the figure erased (flux-1-kontext). Background for its -figure cut-out.",
+      "tags": [
+        "plate",
+        "figure-layer"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-01-shadow-offer",
+      "path": "assets/images/fitd-01-shadow-offer.png",
+      "category": "images",
+      "description": "Faceless shadow figure offering pen and paper to a seated young person. Manipulation, persuasion, hooks.",
+      "tags": [
+        "manipulation",
+        "silhouette",
+        "hook"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-02-signature",
+      "path": "assets/images/fitd-02-signature.png",
+      "category": "images",
+      "description": "Hand signing a blank clipboard under a desk lamp. Commitment, agreement, contracts.",
+      "tags": [
+        "signature",
+        "commitment"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-03-researcher-door-figure",
+      "path": "assets/images/fitd-03-researcher-door-figure.png",
+      "category": "images",
+      "description": "Cut-out of the researcher from fitd-03-researcher-door.",
+      "tags": [
+        "figure-layer",
+        "researcher"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-03-researcher-door-plate",
+      "path": "assets/images/fitd-03-researcher-door-plate.png",
+      "category": "images",
+      "description": "Clean plate: fitd-03-researcher-door with the figure erased (flux-1-kontext). Background for its -figure cut-out.",
+      "tags": [
+        "plate",
+        "figure-layer"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-03-researcher-door",
+      "path": "assets/images/fitd-03-researcher-door.png",
+      "category": "images",
+      "description": "1960s man in a suit with clipboard knocking on a suburban door at dusk. Field experiments, door-to-door studies.",
+      "tags": [
+        "experiment",
+        "1960s",
+        "researcher"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-04-small-sign-figure",
+      "path": "assets/images/fitd-04-small-sign-figure.png",
+      "category": "images",
+      "description": "Cut-out of the man from fitd-04-small-sign.",
+      "tags": [
+        "figure-layer",
+        "homeowner"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-04-small-sign-plate",
+      "path": "assets/images/fitd-04-small-sign-plate.png",
+      "category": "images",
+      "description": "Clean plate: fitd-04-small-sign with the figure erased (flux-1-kontext). Background for its -figure cut-out.",
+      "tags": [
+        "plate",
+        "figure-layer"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-04-small-sign",
+      "path": "assets/images/fitd-04-small-sign.png",
+      "category": "images",
+      "description": "Man on lawn looking at a lit window with a tiny sign in it, 1960s house at night. Small requests, self-image.",
+      "tags": [
+        "experiment",
+        "1960s",
+        "homeowner"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-05-big-sign",
+      "path": "assets/images/fitd-05-big-sign.png",
+      "category": "images",
+      "description": "Huge blank wooden sign towering over a small house and a tiny homeowner. Big requests, escalation.",
+      "tags": [
+        "experiment",
+        "escalation"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-06-puppet-shadow-figure",
+      "path": "assets/images/fitd-06-puppet-shadow-figure.png",
+      "category": "images",
+      "description": "Cut-out of the woman from fitd-06-puppet-shadow.",
+      "tags": [
+        "figure-layer",
+        "relationships"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-06-puppet-shadow-plate",
+      "path": "assets/images/fitd-06-puppet-shadow-plate.png",
+      "category": "images",
+      "description": "Clean plate: fitd-06-puppet-shadow with the figure erased (flux-1-kontext). Background for its -figure cut-out.",
+      "tags": [
+        "plate",
+        "figure-layer"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-06-puppet-shadow",
+      "path": "assets/images/fitd-06-puppet-shadow.png",
+      "category": "images",
+      "description": "Woman alone at a kitchen table; a loved one’s shadow on the wall holds puppet strings. Manipulation in relationships.",
+      "tags": [
+        "manipulation",
+        "relationships",
+        "puppet"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-07-milgram-lab",
+      "path": "assets/images/fitd-07-milgram-lab.png",
+      "category": "images",
+      "description": "1960s psychology lab: uneasy man at a shock generator, stern experimenter in grey lab coat behind, learner visible through glass. Milgram, obedience, authority.",
+      "tags": [
+        "milgram",
+        "obedience",
+        "authority",
+        "experiment",
+        "1960s"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
+    {
+      "id": "fitd-08-switches",
+      "path": "assets/images/fitd-08-switches.png",
+      "category": "images",
+      "description": "Close-up of a long row of toggle switches with a finger pressing one. Escalation, small steps, Milgram.",
+      "tags": [
+        "milgram",
+        "escalation",
+        "switches"
+      ],
+      "usedIn": [
+        "sample-foot-in-the-door",
+        "ep001-the-small-yes"
+      ]
+    },
     {
       "id": "style-reference",
       "path": "assets/images/style-reference.png",

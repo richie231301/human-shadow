@@ -4,7 +4,7 @@ import { Episode } from "./Episode";
 import { VIDEO, secondsToFrames } from "./config";
 import type { Episode as EpisodeData } from "./types/episode";
 // Point this at the episode in production.
-import current from "../episodes/_template/episode.json";
+import current from "../episodes/ep001-the-small-yes/episode.json";
 
 const episode = current as EpisodeData;
 

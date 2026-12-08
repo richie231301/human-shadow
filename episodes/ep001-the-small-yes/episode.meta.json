@@ -1,0 +1,18 @@
+{
+  "id": "ep001-the-small-yes",
+  "title": "The Small Yes: Why You Keep Agreeing to Things You Don't Want",
+  "status": "preview",
+  "topic": "manipulation",
+  "targetMinutes": 9.5,
+  "thesis": "Big compliance is built from small, reasonable-feeling yeses, because each yes changes how we see ourselves and what feels normal; noticing the pattern lets you treat every request as a fresh decision.",
+  "sources": [
+    { "title": "Compliance without pressure: The foot-in-the-door technique", "author": "Freedman, J. L., & Fraser, S. C.", "year": 1966, "url": "https://doi.org/10.1037/h0023552" },
+    { "title": "Low-ball procedure for producing compliance: Commitment then cost", "author": "Cialdini, R. B., Cacioppo, J. T., Bassett, R., & Miller, J. A.", "year": 1978, "url": "https://doi.org/10.1037/0022-3514.36.5.463" },
+    { "title": "Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique", "author": "Cialdini, R. B., et al.", "year": 1975, "url": "https://doi.org/10.1037/h0076284" },
+    { "title": "Behavioral study of obedience", "author": "Milgram, S.", "year": 1963, "url": "https://doi.org/10.1037/h0040525" },
+    { "title": "Self-perception theory", "author": "Bem, D. J.", "year": 1972 },
+    { "title": "The psychology of sunk cost", "author": "Arkes, H. R., & Blumer, C.", "year": 1985, "url": "https://doi.org/10.1016/0749-5978(85)90049-4" }
+  ],
+  "voiceover": "Victor (U1nBX3lzKSM937PaYYfk), eleven_v4, one take per section",
+  "music": "assets/audio/music/dark-underscore-02.mp3, dark-underscore-01.mp3, warm-resolve-01.mp3"
+}

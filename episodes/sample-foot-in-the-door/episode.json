@@ -1,0 +1,439 @@
+{
+  "id": "sample-foot-in-the-door",
+  "title": "The Foot-in-the-Door Technique",
+  "status": "preview",
+  "topic": "manipulation",
+  "targetMinutes": 1.3,
+  "thesis": "Agreeing to a small request makes people far more likely to agree to a big one, because it changes how they see themselves.",
+  "sources": [
+    {
+      "title": "Compliance without pressure: The foot-in-the-door technique",
+      "author": "Freedman, J. L., & Fraser, S. C.",
+      "year": 1966,
+      "url": "https://doi.org/10.1037/h0023552"
+    }
+  ],
+  "voiceover": "Victor (U1nBX3lzKSM937PaYYfk), eleven_v4",
+  "music": "assets/audio/music/dark-underscore-01.mp3",
+  "audio": [
+    {
+      "src": "assets/audio/music/dark-underscore-01.mp3",
+      "atSec": 0,
+      "durationSec": 80,
+      "volume": 0.16,
+      "fadeInSec": 2,
+      "fadeOutSec": 4
+    },
+    {
+      "src": "assets/audio/voiceover/fitd-hook.mp3",
+      "atSec": 0.5
+    },
+    {
+      "src": "assets/audio/voiceover/fitd-full-take.mp3",
+      "atSec": 15.07,
+      "trimStartSec": 12.45,
+      "durationSec": 45
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 0.2,
+      "durationSec": 4,
+      "volume": 0.4,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/pen-signature.mp3",
+      "atSec": 11.6,
+      "durationSec": 2,
+      "volume": 0.5,
+      "fadeOutSec": 0.5
+    },
+    {
+      "src": "assets/audio/sfx/door-knock.mp3",
+      "atSec": 15,
+      "durationSec": 3,
+      "volume": 0.35,
+      "fadeOutSec": 1
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 32.3,
+      "durationSec": 4,
+      "volume": 0.5,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 44.2,
+      "durationSec": 4,
+      "volume": 0.6,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 56.5,
+      "volume": 0.5
+    },
+    {
+      "src": "assets/audio/voiceover/fitd-milgram.mp3",
+      "atSec": 60.5
+    },
+    {
+      "src": "assets/audio/voiceover/fitd-full-take.mp3",
+      "atSec": 104,
+      "trimStartSec": 57.45
+    },
+    {
+      "src": "assets/audio/music/dark-underscore-01.mp3",
+      "atSec": 76,
+      "trimStartSec": 6,
+      "durationSec": 46.13,
+      "volume": 0.16,
+      "fadeInSec": 4,
+      "fadeOutSec": 3
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 60.3,
+      "volume": 0.45
+    },
+    {
+      "src": "assets/audio/sfx/switch-click-hum.mp3",
+      "atSec": 74,
+      "durationSec": 3,
+      "volume": 0.45,
+      "fadeOutSec": 1
+    },
+    {
+      "src": "assets/audio/sfx/switch-click-hum.mp3",
+      "atSec": 76.4,
+      "durationSec": 3,
+      "volume": 0.5,
+      "fadeOutSec": 1
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 85.7,
+      "durationSec": 4,
+      "volume": 0.55,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/switch-click-hum.mp3",
+      "atSec": 101.2,
+      "durationSec": 3,
+      "volume": 0.4,
+      "fadeOutSec": 1.2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s01-hook",
+      "section": "hook",
+      "durationSec": 9,
+      "narration": "If someone wants something big from you, they won't ask for it. They'll ask for something so small you'd feel rude saying no.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-01-shadow-offer.png",
+        "figure": "assets/images/fitd-01-shadow-offer-figure.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.45,
+        "figureMotion": "parallax",
+        "flicker": true,
+        "plate": "assets/images/fitd-01-shadow-offer-plate.png"
+      },
+      "assets": [
+        "fitd-01-shadow-offer",
+        "fitd-01-shadow-offer-figure"
+      ]
+    },
+    {
+      "id": "s02-small-asks",
+      "section": "hook",
+      "durationSec": 6.2,
+      "narration": "A minute of your time. A tiny favor. A signature. And it works far better than you'd think.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-02-signature.png",
+        "move": "push-in",
+        "focusX": 0.55,
+        "focusY": 0.55,
+        "flicker": true
+      },
+      "assets": [
+        "fitd-02-signature"
+      ]
+    },
+    {
+      "id": "s03-researchers",
+      "section": "study",
+      "durationSec": 4.8,
+      "narration": "In 1966, two Stanford researchers sent people door to door.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-03-researcher-door.png",
+        "figure": "assets/images/fitd-03-researcher-door-figure.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.5,
+        "figureMotion": "approach",
+        "plate": "assets/images/fitd-03-researcher-door-plate.png"
+      },
+      "assets": [
+        "fitd-03-researcher-door",
+        "fitd-03-researcher-door-figure"
+      ]
+    },
+    {
+      "id": "s04-small-request",
+      "section": "study",
+      "durationSec": 7.9,
+      "narration": "Some homeowners were first asked to put a small, three-inch sign in their window promoting safe driving. Almost everyone agreed.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-04-small-sign.png",
+        "figure": "assets/images/fitd-04-small-sign-figure.png",
+        "move": "push-in",
+        "focusX": 0.85,
+        "focusY": 0.38,
+        "figureMotion": "parallax",
+        "plate": "assets/images/fitd-04-small-sign-plate.png"
+      },
+      "assets": [
+        "fitd-04-small-sign",
+        "fitd-04-small-sign-figure"
+      ]
+    },
+    {
+      "id": "s05-big-request",
+      "section": "study",
+      "durationSec": 8.1,
+      "narration": "Two weeks later, a different person came back with a much bigger request: let us put a huge, badly lettered sign on your front lawn.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-05-big-sign.png",
+        "move": "pull-out",
+        "focusX": 0.55,
+        "focusY": 0.3
+      },
+      "assets": [
+        "fitd-05-big-sign"
+      ]
+    },
+    {
+      "id": "s06-results",
+      "section": "study",
+      "durationSec": 10.5,
+      "narration": "Of the people who had never been asked before, fewer than one in five said yes. Of the people who had agreed to the tiny sign? More than three out of four.",
+      "component": "StatCompare",
+      "props": {
+        "heading": "How many in each group said yes",
+        "items": [
+          {
+            "label": "Group 1\nonly asked for the big sign",
+            "value": 17,
+            "atSec": 2.7
+          },
+          {
+            "label": "Group 2\nsaid yes to the small sign first",
+            "value": 76,
+            "atSec": 8.3,
+            "highlight": true
+          }
+        ],
+        "source": "Freedman & Fraser (1966)"
+      },
+      "assets": []
+    },
+    {
+      "id": "s07-self-image",
+      "section": "explanation",
+      "durationSec": 10.3,
+      "narration": "That first small yes changed how they saw themselves. I'm the kind of person who helps with this. And people work hard to stay consistent with who they think they are.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-04-small-sign.png",
+        "figure": "assets/images/fitd-04-small-sign-figure.png",
+        "move": "push-in",
+        "focusX": 0.22,
+        "focusY": 0.35,
+        "figureMotion": "breathe",
+        "plate": "assets/images/fitd-04-small-sign-plate.png"
+      },
+      "assets": [
+        "fitd-04-small-sign",
+        "fitd-04-small-sign-figure"
+      ]
+    },
+    {
+      "id": "s08-name",
+      "section": "explanation",
+      "durationSec": 3.7,
+      "narration": "Psychologists call it the foot-in-the-door technique.",
+      "component": "TitleCard",
+      "props": {
+        "title": "The Foot-in-the-Door\nTechnique",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "m01-yale",
+      "section": "milgram",
+      "durationSec": 6.1,
+      "narration": "Now take that idea somewhere darker. In 1961, at Yale University,",
+      "component": "TitleCard",
+      "props": {
+        "title": "Yale University, 1961",
+        "subtitle": "Stanley Milgram",
+        "atSec": 2.8
+      },
+      "assets": []
+    },
+    {
+      "id": "m02-lab",
+      "section": "milgram",
+      "durationSec": 7.1,
+      "narration": "Stanley Milgram asked ordinary people to give a stranger an electric shock every time he got an answer wrong.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-07-milgram-lab.png",
+        "move": "push-in",
+        "focusX": 0.85,
+        "focusY": 0.3
+      },
+      "assets": [
+        "fitd-07-milgram-lab"
+      ]
+    },
+    {
+      "id": "m03-switches",
+      "section": "milgram",
+      "durationSec": 8.9,
+      "narration": "It started at just fifteen volts. Each mistake added fifteen more. The shocks were not real. The volunteers did not know that.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-08-switches.png",
+        "move": "pan-right",
+        "focusX": 0.5,
+        "focusY": 0.5,
+        "flicker": true
+      },
+      "assets": [
+        "fitd-08-switches"
+      ]
+    },
+    {
+      "id": "m04-results",
+      "section": "milgram",
+      "durationSec": 6.7,
+      "narration": "Almost two out of three kept going, all the way to four hundred and fifty volts.",
+      "component": "StatCompare",
+      "props": {
+        "heading": "Milgram’s volunteers",
+        "items": [
+          {
+            "label": "Stopped before\nthe maximum",
+            "value": 35,
+            "atSec": 0.5
+          },
+          {
+            "label": "Went all the way\nto 450 volts",
+            "value": 65,
+            "atSec": 0.5,
+            "highlight": true
+          }
+        ],
+        "source": "Milgram (1963)"
+      },
+      "assets": []
+    },
+    {
+      "id": "m05-authority",
+      "section": "milgram",
+      "durationSec": 5,
+      "narration": "An authority figure telling them to continue played a big part. But so did the steps.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-07-milgram-lab.png",
+        "move": "push-in",
+        "focusX": 0.15,
+        "focusY": 0.25
+      },
+      "assets": [
+        "fitd-07-milgram-lab"
+      ]
+    },
+    {
+      "id": "m06-one-more-step",
+      "section": "milgram",
+      "durationSec": 9.3,
+      "narration": "Almost no one would agree to give a stranger a dangerous shock. But fifteen volts more than the last one? That is just one more small step.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-08-switches.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "fitd-08-switches"
+      ]
+    },
+    {
+      "id": "s09-who-uses-it",
+      "section": "warning",
+      "durationSec": 8.93,
+      "narration": "Salespeople use it. Scammers use it. And the people closest to you can use it too, one small favor at a time.",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-06-puppet-shadow.png",
+        "figure": "assets/images/fitd-06-puppet-shadow-figure.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.35,
+        "figureMotion": "breathe",
+        "flicker": true,
+        "plate": "assets/images/fitd-06-puppet-shadow-plate.png"
+      },
+      "assets": [
+        "fitd-06-puppet-shadow",
+        "fitd-06-puppet-shadow-figure"
+      ]
+    },
+    {
+      "id": "s10-question",
+      "section": "outro",
+      "durationSec": 5,
+      "narration": "So the next time a request feels bigger than it should, ask yourself:",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-01-shadow-offer.png",
+        "figure": "assets/images/fitd-01-shadow-offer-figure.png",
+        "move": "pull-out",
+        "focusX": 0.4,
+        "focusY": 0.45,
+        "figureMotion": "parallax",
+        "plate": "assets/images/fitd-01-shadow-offer-plate.png"
+      },
+      "assets": [
+        "fitd-01-shadow-offer",
+        "fitd-01-shadow-offer-figure"
+      ]
+    },
+    {
+      "id": "s11-closing-card",
+      "section": "outro",
+      "durationSec": 4.6,
+      "narration": "What did I already say yes to?",
+      "component": "TitleCard",
+      "props": {
+        "title": "What did I already say yes to?",
+        "subtitle": "The Human Shadow",
+        "atSec": 0.2
+      },
+      "assets": []
+    }
+  ]
+}

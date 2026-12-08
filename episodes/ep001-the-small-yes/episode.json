@@ -1,0 +1,1586 @@
+{
+  "id": "ep001-the-small-yes",
+  "title": "The Small Yes: Why You Keep Agreeing to Things You Don't Want",
+  "status": "preview",
+  "topic": "manipulation",
+  "targetMinutes": 9.5,
+  "thesis": "Big compliance is built from small, reasonable-feeling yeses, because each yes changes how we see ourselves and what feels normal; noticing the pattern lets you treat every request as a fresh decision.",
+  "sources": [
+    {
+      "title": "Compliance without pressure: The foot-in-the-door technique",
+      "author": "Freedman, J. L., & Fraser, S. C.",
+      "year": 1966,
+      "url": "https://doi.org/10.1037/h0023552"
+    },
+    {
+      "title": "Low-ball procedure for producing compliance: Commitment then cost",
+      "author": "Cialdini, R. B., Cacioppo, J. T., Bassett, R., & Miller, J. A.",
+      "year": 1978,
+      "url": "https://doi.org/10.1037/0022-3514.36.5.463"
+    },
+    {
+      "title": "Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique",
+      "author": "Cialdini, R. B., et al.",
+      "year": 1975,
+      "url": "https://doi.org/10.1037/h0076284"
+    },
+    {
+      "title": "Behavioral study of obedience",
+      "author": "Milgram, S.",
+      "year": 1963,
+      "url": "https://doi.org/10.1037/h0040525"
+    },
+    {
+      "title": "Self-perception theory",
+      "author": "Bem, D. J.",
+      "year": 1972
+    },
+    {
+      "title": "The psychology of sunk cost",
+      "author": "Arkes, H. R., & Blumer, C.",
+      "year": 1985,
+      "url": "https://doi.org/10.1016/0749-5978(85)90049-4"
+    }
+  ],
+  "voiceover": "Victor (U1nBX3lzKSM937PaYYfk), eleven_v4, one take per section",
+  "music": "assets/audio/music/dark-underscore-02.mp3, dark-underscore-01.mp3, warm-resolve-01.mp3",
+  "audio": [
+    {
+      "src": "assets/audio/music/warm-resolve-01.mp3",
+      "atSec": 426.97,
+      "durationSec": 103.67,
+      "volume": 0.15,
+      "fadeInSec": 3,
+      "fadeOutSec": 5
+    },
+    {
+      "src": "assets/audio/music/dark-underscore-02.mp3",
+      "atSec": 252,
+      "trimStartSec": 1,
+      "durationSec": 177.97,
+      "volume": 0.14,
+      "fadeInSec": 4,
+      "fadeOutSec": 4
+    },
+    {
+      "src": "assets/audio/music/dark-underscore-01.mp3",
+      "atSec": 176,
+      "durationSec": 80,
+      "volume": 0.14,
+      "fadeInSec": 4,
+      "fadeOutSec": 4
+    },
+    {
+      "src": "assets/audio/music/dark-underscore-02.mp3",
+      "atSec": 0,
+      "durationSec": 180,
+      "volume": 0.14,
+      "fadeInSec": 2,
+      "fadeOutSec": 4
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-00-cold-open.mp3",
+      "atSec": 0.5
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 45.2,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-01-cover-me.mp3",
+      "atSec": 49.1
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-01b-cta-comment.mp3",
+      "atSec": 107.1
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 114.17,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-02-why-it-works.mp3",
+      "atSec": 118.0667
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 167.1,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-03-twenty-dollars.mp3",
+      "atSec": 171
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 217.33,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-04-love.mp3",
+      "atSec": 221.2333
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 268.53,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-05-price-changes.mp3",
+      "atSec": 272.4333
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 325.23,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-06-giant-ask.mp3",
+      "atSec": 329.1333
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 369.17,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-07-how-far.mp3",
+      "atSec": 373.0667
+    },
+    {
+      "src": "assets/audio/sfx/whoosh-dark.mp3",
+      "atSec": 427.97,
+      "durationSec": 1,
+      "volume": 0.35,
+      "fadeOutSec": 0.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-08-take-it-back.mp3",
+      "atSec": 431.8667
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-09-close.mp3",
+      "atSec": 490.3
+    },
+    {
+      "src": "assets/audio/voiceover/ep001-10-outro-cta.mp3",
+      "atSec": 517.0333
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 0.2,
+      "durationSec": 4,
+      "volume": 0.35,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/pen-signature.mp3",
+      "atSec": 26.1,
+      "durationSec": 2,
+      "volume": 0.45,
+      "fadeOutSec": 0.5
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 38.88,
+      "durationSec": 5,
+      "volume": 0.45,
+      "fadeOutSec": 2
+    },
+    {
+      "src": "assets/audio/sfx/door-knock.mp3",
+      "atSec": 118.37,
+      "durationSec": 3,
+      "volume": 0.3,
+      "fadeOutSec": 1
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 140.8,
+      "durationSec": 4,
+      "volume": 0.4,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 315.48,
+      "durationSec": 4,
+      "volume": 0.35,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 373.07,
+      "durationSec": 4,
+      "volume": 0.4,
+      "fadeOutSec": 1.5
+    },
+    {
+      "src": "assets/audio/sfx/switch-click-hum.mp3",
+      "atSec": 387.27,
+      "durationSec": 3,
+      "volume": 0.35,
+      "fadeOutSec": 1
+    },
+    {
+      "src": "assets/audio/sfx/boom-low.mp3",
+      "atSec": 514.55,
+      "durationSec": 5,
+      "volume": 0.4,
+      "fadeOutSec": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold-open-01",
+      "section": "cold-open",
+      "durationSec": 6.1333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-01-yes-no-shadow.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-eo-01-yes-no-shadow"
+      ]
+    },
+    {
+      "id": "cold-open-02",
+      "section": "cold-open",
+      "durationSec": 7.1333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-02-arms-full.png",
+        "move": "pan-right",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-eo-02-arms-full"
+      ]
+    },
+    {
+      "id": "cold-open-03",
+      "section": "cold-open",
+      "durationSec": 5.0333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-03-awake-bed.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-eo-03-awake-bed"
+      ]
+    },
+    {
+      "id": "cold-open-04",
+      "section": "cold-open",
+      "durationSec": 7.3333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-04-tiny-steps.png",
+        "move": "pull-out",
+        "focusX": 0.4,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-eo-04-tiny-steps"
+      ]
+    },
+    {
+      "id": "cold-open-05",
+      "section": "cold-open",
+      "durationSec": 7.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-02-signature.png",
+        "move": "push-in",
+        "focusX": 0.55,
+        "focusY": 0.55
+      },
+      "assets": [
+        "fitd-02-signature"
+      ]
+    },
+    {
+      "id": "cold-open-06",
+      "section": "cold-open",
+      "durationSec": 6,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-01-shadow-offer.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.45,
+        "figure": "assets/images/fitd-01-shadow-offer-figure.png",
+        "plate": "assets/images/fitd-01-shadow-offer-plate.png",
+        "figureMotion": "parallax"
+      },
+      "assets": [
+        "fitd-01-shadow-offer",
+        "fitd-01-shadow-offer-figure",
+        "fitd-01-shadow-offer-plate"
+      ]
+    },
+    {
+      "id": "cold-open-07",
+      "section": "cold-open",
+      "durationSec": 6.3333,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "The Small Yes",
+        "subtitle": "Why you keep agreeing to things you don't want",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch1-card",
+      "section": "ch1",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "“Can you cover me\nfor ten minutes?”",
+        "subtitle": "Chapter 1",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch1-01",
+      "section": "ch1",
+      "durationSec": 12.4667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-01-coworker-leans.png",
+        "move": "push-in",
+        "focusX": 0.55,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c1-01-coworker-leans"
+      ]
+    },
+    {
+      "id": "ch1-02",
+      "section": "ch1",
+      "durationSec": 6.3333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-01-coworker-leans.png",
+        "move": "pan-left",
+        "focusX": 0.35,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c1-01-coworker-leans"
+      ]
+    },
+    {
+      "id": "ch1-03",
+      "section": "ch1",
+      "durationSec": 7.8667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-03-report-stack.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c1-03-report-stack"
+      ]
+    },
+    {
+      "id": "ch1-04",
+      "section": "ch1",
+      "durationSec": 5.3667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-04-meeting.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c1-04-meeting"
+      ]
+    },
+    {
+      "id": "ch1-05",
+      "section": "ch1",
+      "durationSec": 5.5333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-05-late-office.png",
+        "move": "push-in",
+        "focusX": 0.55,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c1-05-late-office"
+      ]
+    },
+    {
+      "id": "ch1-06",
+      "section": "ch1",
+      "durationSec": 5.8,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-06-reflection-window.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c1-06-reflection-window"
+      ]
+    },
+    {
+      "id": "ch1-07",
+      "section": "ch1",
+      "durationSec": 8.0333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-07-many-hands.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c1-07-many-hands"
+      ]
+    },
+    {
+      "id": "ch1-08",
+      "section": "ch1",
+      "durationSec": 6.6,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-06-reflection-window.png",
+        "move": "pan-right",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c1-06-reflection-window"
+      ]
+    },
+    {
+      "id": "ch1-cta-01",
+      "section": "ch1-cta",
+      "durationSec": 7.4667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c1-07-many-hands.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.35
+      },
+      "assets": [
+        "ep001-c1-07-many-hands"
+      ]
+    },
+    {
+      "id": "ch2-card",
+      "section": "ch2",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "Why this\nworks on you",
+        "subtitle": "Chapter 2",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch2-01",
+      "section": "ch2",
+      "durationSec": 10.5,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-03-researcher-door.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "figure": "assets/images/fitd-03-researcher-door-figure.png",
+        "plate": "assets/images/fitd-03-researcher-door-plate.png",
+        "figureMotion": "approach"
+      },
+      "assets": [
+        "fitd-03-researcher-door",
+        "fitd-03-researcher-door-figure",
+        "fitd-03-researcher-door-plate"
+      ]
+    },
+    {
+      "id": "ch2-02",
+      "section": "ch2",
+      "durationSec": 3.5667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-04-small-sign.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "figure": "assets/images/fitd-04-small-sign-figure.png",
+        "plate": "assets/images/fitd-04-small-sign-plate.png",
+        "figureMotion": "breathe"
+      },
+      "assets": [
+        "fitd-04-small-sign",
+        "fitd-04-small-sign-figure",
+        "fitd-04-small-sign-plate"
+      ]
+    },
+    {
+      "id": "ch2-03",
+      "section": "ch2",
+      "durationSec": 5.8667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-05-big-sign.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "fitd-05-big-sign"
+      ]
+    },
+    {
+      "id": "ch2-04",
+      "section": "ch2",
+      "durationSec": 7.8333,
+      "narration": "",
+      "component": "StatCompare",
+      "props": {
+        "heading": "Said yes to the giant lawn sign",
+        "items": [
+          {
+            "label": "Asked cold",
+            "value": 17,
+            "atSec": 1
+          },
+          {
+            "label": "Said yes to the\ntiny sign first",
+            "value": 76,
+            "atSec": 3.2,
+            "highlight": true
+          }
+        ],
+        "source": "Freedman & Fraser (1966)"
+      },
+      "assets": []
+    },
+    {
+      "id": "ch2-05",
+      "section": "ch2",
+      "durationSec": 8.3,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c2-05-self-portrait.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c2-05-self-portrait"
+      ]
+    },
+    {
+      "id": "ch2-06",
+      "section": "ch2",
+      "durationSec": 7,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c2-06-handshake.png",
+        "move": "pan-left",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c2-06-handshake"
+      ]
+    },
+    {
+      "id": "ch2-07",
+      "section": "ch2",
+      "durationSec": 6.3667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-06-puppet-shadow.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "figure": "assets/images/fitd-06-puppet-shadow-figure.png",
+        "plate": "assets/images/fitd-06-puppet-shadow-plate.png",
+        "figureMotion": "parallax"
+      },
+      "assets": [
+        "fitd-06-puppet-shadow",
+        "fitd-06-puppet-shadow-figure",
+        "fitd-06-puppet-shadow-plate"
+      ]
+    },
+    {
+      "id": "ch3-card",
+      "section": "ch3",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "“Just twenty dollars\nuntil Friday”",
+        "subtitle": "Chapter 3",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch3-01",
+      "section": "ch3",
+      "durationSec": 7.4667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-01-twenty-bill.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.55
+      },
+      "assets": [
+        "ep001-c3-01-twenty-bill"
+      ]
+    },
+    {
+      "id": "ch3-02",
+      "section": "ch3",
+      "durationSec": 4.9,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-02-phone-glow.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c3-02-phone-glow"
+      ]
+    },
+    {
+      "id": "ch3-03",
+      "section": "ch3",
+      "durationSec": 6.4667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-03-wallet-open.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c3-03-wallet-open"
+      ]
+    },
+    {
+      "id": "ch3-04",
+      "section": "ch3",
+      "durationSec": 5.5,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-04-bills-pile.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c3-04-bills-pile"
+      ]
+    },
+    {
+      "id": "ch3-05",
+      "section": "ch3",
+      "durationSec": 10.0333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-05-digging.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.55
+      },
+      "assets": [
+        "ep001-c3-05-digging"
+      ]
+    },
+    {
+      "id": "ch3-06",
+      "section": "ch3",
+      "durationSec": 12.3667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c3-01-twenty-bill.png",
+        "move": "pan-right",
+        "focusX": 0.65,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c3-01-twenty-bill"
+      ]
+    },
+    {
+      "id": "ch4-card",
+      "section": "ch4",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "When love asks\nfor a little more",
+        "subtitle": "Chapter 4",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch4-01",
+      "section": "ch4",
+      "durationSec": 5.7667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-01-couple-sofa.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c4-01-couple-sofa"
+      ]
+    },
+    {
+      "id": "ch4-02",
+      "section": "ch4",
+      "durationSec": 8.7,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-02-two-phones.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c4-02-two-phones"
+      ]
+    },
+    {
+      "id": "ch4-03",
+      "section": "ch4",
+      "durationSec": 7.1,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-03-leaving-door.png",
+        "move": "pan-left",
+        "focusX": 0.55,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c4-03-leaving-door"
+      ]
+    },
+    {
+      "id": "ch4-04",
+      "section": "ch4",
+      "durationSec": 6.1333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-04-window-alone.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c4-04-window-alone"
+      ]
+    },
+    {
+      "id": "ch4-05",
+      "section": "ch4",
+      "durationSec": 7.8333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-05-gentle-chain.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c4-05-gentle-chain"
+      ]
+    },
+    {
+      "id": "ch4-06",
+      "section": "ch4",
+      "durationSec": 3.9333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-01-couple-sofa.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c4-01-couple-sofa"
+      ]
+    },
+    {
+      "id": "ch4-07",
+      "section": "ch4",
+      "durationSec": 8.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-07-permission.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.55
+      },
+      "assets": [
+        "ep001-c4-07-permission"
+      ]
+    },
+    {
+      "id": "ch5-card",
+      "section": "ch5",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "The price that changes\nafter you say yes",
+        "subtitle": "Chapter 5",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch5-01",
+      "section": "ch5",
+      "durationSec": 9.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-01-concert-phone.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c5-01-concert-phone"
+      ]
+    },
+    {
+      "id": "ch5-02",
+      "section": "ch5",
+      "durationSec": 7.5333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-02-card-shock.png",
+        "move": "push-in",
+        "focusX": 0.55,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c5-02-card-shock"
+      ]
+    },
+    {
+      "id": "ch5-03",
+      "section": "ch5",
+      "durationSec": 8.4333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-03-small-print.png",
+        "move": "pan-right",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c5-03-small-print"
+      ]
+    },
+    {
+      "id": "ch5-04",
+      "section": "ch5",
+      "durationSec": 7.0667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-04-dealership.png",
+        "move": "push-in",
+        "focusX": 0.6,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c5-04-dealership"
+      ]
+    },
+    {
+      "id": "ch5-05",
+      "section": "ch5",
+      "durationSec": 4.6333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-01-concert-phone.png",
+        "move": "pan-right",
+        "focusX": 0.7,
+        "focusY": 0.3
+      },
+      "assets": [
+        "ep001-c5-01-concert-phone"
+      ]
+    },
+    {
+      "id": "ch5-06",
+      "section": "ch5",
+      "durationSec": 6.5667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-05-daydream-driveway.png",
+        "move": "pull-out",
+        "focusX": 0.55,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c5-05-daydream-driveway"
+      ]
+    },
+    {
+      "id": "ch5-07",
+      "section": "ch5",
+      "durationSec": 3.7333,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "The Low-Ball",
+        "subtitle": "Get the yes first. Reveal the real cost later.",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch5-08",
+      "section": "ch5",
+      "durationSec": 6,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c5-04-dealership.png",
+        "move": "pull-out",
+        "focusX": 0.45,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c5-04-dealership"
+      ]
+    },
+    {
+      "id": "ch6-card",
+      "section": "ch6",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "The giant ask",
+        "subtitle": "Chapter 6",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch6-01",
+      "section": "ch6",
+      "durationSec": 6,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c6-01-moving-ask.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c6-01-moving-ask"
+      ]
+    },
+    {
+      "id": "ch6-02",
+      "section": "ch6",
+      "durationSec": 5.4,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c6-02-stairs.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.35
+      },
+      "assets": [
+        "ep001-c6-02-stairs"
+      ]
+    },
+    {
+      "id": "ch6-03",
+      "section": "ch6",
+      "durationSec": 8.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c6-03-couch.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c6-03-couch"
+      ]
+    },
+    {
+      "id": "ch6-04",
+      "section": "ch6",
+      "durationSec": 8.9,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c6-01-moving-ask.png",
+        "move": "pan-left",
+        "focusX": 0.35,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c6-01-moving-ask"
+      ]
+    },
+    {
+      "id": "ch6-05",
+      "section": "ch6",
+      "durationSec": 3.3667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c2-06-handshake.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c2-06-handshake"
+      ]
+    },
+    {
+      "id": "ch6-06",
+      "section": "ch6",
+      "durationSec": 8.5333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c6-04-kid-puppy.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c6-04-kid-puppy"
+      ]
+    },
+    {
+      "id": "ch7-card",
+      "section": "ch7",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "How far a small\nstep can go",
+        "subtitle": "Chapter 7",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch7-01",
+      "section": "ch7",
+      "durationSec": 4.4333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-04-tiny-steps.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.55
+      },
+      "assets": [
+        "ep001-eo-04-tiny-steps"
+      ]
+    },
+    {
+      "id": "ch7-02",
+      "section": "ch7",
+      "durationSec": 9.8333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-07-milgram-lab.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45,
+        "flicker": true
+      },
+      "assets": [
+        "fitd-07-milgram-lab"
+      ]
+    },
+    {
+      "id": "ch7-03",
+      "section": "ch7",
+      "durationSec": 8.5333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-08-switches.png",
+        "move": "pan-right",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "fitd-08-switches"
+      ]
+    },
+    {
+      "id": "ch7-04",
+      "section": "ch7",
+      "durationSec": 5.8,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-04-tiny-steps.png",
+        "move": "pull-out",
+        "focusX": 0.4,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-eo-04-tiny-steps"
+      ]
+    },
+    {
+      "id": "ch7-05",
+      "section": "ch7",
+      "durationSec": 7.6667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/fitd-01-shadow-offer.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "fitd-01-shadow-offer"
+      ]
+    },
+    {
+      "id": "ch7-06",
+      "section": "ch7",
+      "durationSec": 4.7333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c7-02-scam-text.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c7-02-scam-text"
+      ]
+    },
+    {
+      "id": "ch7-07",
+      "section": "ch7",
+      "durationSec": 5.1,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c7-03-cult-dinner.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.35
+      },
+      "assets": [
+        "ep001-c7-03-cult-dinner"
+      ]
+    },
+    {
+      "id": "ch7-08",
+      "section": "ch7",
+      "durationSec": 3.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c4-05-gentle-chain.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c4-05-gentle-chain"
+      ]
+    },
+    {
+      "id": "ch7-09",
+      "section": "ch7",
+      "durationSec": 5.9667,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-eo-01-yes-no-shadow.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-eo-01-yes-no-shadow"
+      ]
+    },
+    {
+      "id": "ch8-card",
+      "section": "ch8",
+      "durationSec": 3.5,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "Taking your\nyes back",
+        "subtitle": "Chapter 8",
+        "atSec": 0.2
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-01",
+      "section": "ch8",
+      "durationSec": 3.2,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-01-dawn-window.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c8-01-dawn-window"
+      ]
+    },
+    {
+      "id": "ch8-02",
+      "section": "ch8",
+      "durationSec": 5.9333,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "1. The fresh-start test",
+        "subtitle": "If this were the first thing they asked, would I say yes?",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-03",
+      "section": "ch8",
+      "durationSec": 4.5,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-02-blank-page.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.5
+      },
+      "assets": [
+        "ep001-c8-02-blank-page"
+      ]
+    },
+    {
+      "id": "ch8-04",
+      "section": "ch8",
+      "durationSec": 5.0333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-03-stack-down.png",
+        "move": "pull-out",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c8-03-stack-down"
+      ]
+    },
+    {
+      "id": "ch8-05",
+      "section": "ch8",
+      "durationSec": 5.6,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "2. Buy yourself time",
+        "subtitle": "“Let me think about it” is a full sentence.",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-06",
+      "section": "ch8",
+      "durationSec": 2.9,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-04-breath.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c8-04-breath"
+      ]
+    },
+    {
+      "id": "ch8-07",
+      "section": "ch8",
+      "durationSec": 5.2,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "3. New terms,\nnew decision",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-08",
+      "section": "ch8",
+      "durationSec": 3.8,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-05-scale.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c8-05-scale"
+      ]
+    },
+    {
+      "id": "ch8-09",
+      "section": "ch8",
+      "durationSec": 4,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "4. “This time it’s a no.”",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-10",
+      "section": "ch8",
+      "durationSec": 6.2,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-06-warm-no.png",
+        "move": "pan-left",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c8-06-warm-no"
+      ]
+    },
+    {
+      "id": "ch8-11",
+      "section": "ch8",
+      "durationSec": 3.4667,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "5. Permission\nto change",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "ch8-12",
+      "section": "ch8",
+      "durationSec": 8.6,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c8-07-path-fork.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c8-07-path-fork"
+      ]
+    },
+    {
+      "id": "close-01",
+      "section": "close",
+      "durationSec": 6.7333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c9-01-kindness.png",
+        "move": "push-in",
+        "focusX": 0.45,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c9-01-kindness"
+      ]
+    },
+    {
+      "id": "close-02",
+      "section": "close",
+      "durationSec": 7.2333,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c9-02-lantern.png",
+        "move": "push-in",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c9-02-lantern"
+      ]
+    },
+    {
+      "id": "close-03",
+      "section": "close",
+      "durationSec": 7.2,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c9-03-doorway.png",
+        "move": "push-in",
+        "focusX": 0.4,
+        "focusY": 0.4
+      },
+      "assets": [
+        "ep001-c9-03-doorway"
+      ]
+    },
+    {
+      "id": "close-04",
+      "section": "close",
+      "durationSec": 5.5667,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "What did I already\nsay yes to?",
+        "atSec": 0.15
+      },
+      "assets": []
+    },
+    {
+      "id": "outro-01",
+      "section": "outro",
+      "durationSec": 9.2,
+      "narration": "",
+      "component": "ImageScene",
+      "props": {
+        "image": "assets/images/ep001-c9-01-kindness.png",
+        "move": "pull-out",
+        "focusX": 0.5,
+        "focusY": 0.45
+      },
+      "assets": [
+        "ep001-c9-01-kindness"
+      ]
+    },
+    {
+      "id": "outro-02",
+      "section": "outro",
+      "durationSec": 4.8,
+      "narration": "",
+      "component": "TitleCard",
+      "props": {
+        "title": "The Human Shadow",
+        "subtitle": "Subscribe for the next episode",
+        "atSec": 0.15
+      },
+      "assets": []
+    }
+  ]
+}

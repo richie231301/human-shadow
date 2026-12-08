@@ -30,6 +30,8 @@ YouTube channel on psychology: human behavior, manipulation, relationships, powe
 - Ask for approval before major architectural changes (new dependencies, changing the episode schema, render settings or folder layout).
 
 ## Production rules
+- Follow the `human-shadow-production` skill (`.claude/skills/human-shadow-production/SKILL.md`) for the step-by-step pipeline, components and ElevenLabs settings.
+- Narrator: ElevenLabs voice **Victor** (`U1nBX3lzKSM937PaYYfk`), model `eleven_v4`, one take per generation. Voiceovers cost credits: estimate first for full episodes.
 - Every episode is defined in structured JSON (`episode.json`): metadata, sources, scenes (narration, component, props, asset ids).
 - Render a short preview (`npm run preview`) and get approval before rendering a full episode.
 - Content must be original and researched: cite real studies and sources in `sources`, avoid pop-psych myths, explain rather than diagnose.
